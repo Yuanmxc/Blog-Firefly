@@ -51,8 +51,7 @@ export const siteConfig: SiteConfig = {
 	site_url: "https://yuanmxc.github.io",
 
 	// 站点描述
-	description:
-		"挫其锐，解其纷，和其光，同其尘。",
+	description: "挫其锐，解其纷，和其光，同其尘。",
 
 	// 站点关键词
 	keywords: [
